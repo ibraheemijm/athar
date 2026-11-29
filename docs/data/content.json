@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "notice": "محتوى نموذجي لتجربة التصميم فقط. ليس آية ولا هداية معتمدة، ولم تتم مراجعته.",
+  "topics": [
+    { "id": "relations", "label": "العلاقات" },
+    { "id": "work", "label": "العمل" },
+    { "id": "self", "label": "النفس" },
+    { "id": "family", "label": "الأسرة" }
+  ],
+  "items": [
+    {
+      "id": "sample-1",
+      "status": "design-sample",
+      "topic": "relations",
+      "surah": null,
+      "ayah": null,
+      "verse_text": null,
+      "guidance_focus": "موضع وصف الهداية في سطر واحد، بصياغة عملية دون تفسير للآية.",
+      "life_context": "موقف يومي يظهر فيه موضع التطبيق، مثل حديث مع زميل أو جار.",
+      "steps": [
+        "حدّد موقفاً واحداً في يومك يمكن أن تطبّق فيه الهداية.",
+        "اكتب في سطر واحد ما ستفعله بالتحديد.",
+        "نفّذه في أقرب فرصة، ثم عد وسجّل ما حدث."
+      ],
+      "starter_action": "خطوة صغيرة من اختيارك تستغرق دقائق.",
+      "obstacles": [
+        { "problem": "أنسى في زحمة اليوم", "tip": "اربط العمل بوقت ثابت، مثل ما بعد الصلاة أو قبل النوم." }
+      ],
+      "source": null,
+      "verified_at": null,
+      "reviewer": null
+    },
+    {
+      "id": "sample-2",
+      "status": "design-sample",
+      "topic": "work",
+      "surah": null,
+      "ayah": null,
+      "verse_text": null,
+      "guidance_focus": "موضع وصف هداية أخرى، مرتبطة بالعمل والمسؤولية اليومية.",
+      "life_context": "مهمة مؤجلة أو اجتماع أو تعامل مع عميل.",
+      "steps": [
+        "اختر مهمة واحدة مؤجلة.",
+        "قسّمها إلى خطوة تنجزها اليوم.",
+        "سجّل ما أنجزته وما عطّلك."
+      ],
+      "starter_action": "ابدأ بأصغر جزء من المهمة.",
+      "obstacles": [],
+      "source": null,
+      "verified_at": null,
+      "reviewer": null
+    },
+    {
+      "id": "sample-3",
+      "status": "design-sample",
+      "topic": "self",
+      "surah": null,
+      "ayah": null,
+      "verse_text": null,
+      "guidance_focus": "موضع وصف هداية ثالثة، تتصل بعلاقة الإنسان بنفسه.",
+      "life_context": "لحظة هدوء في آخر اليوم.",
+      "steps": [
+        "خصّص خمس دقائق دون شاشة.",
+        "اكتب ما مرّ بك اليوم ويتصل بالهداية.",
+        "اختر شيئاً واحداً تكرره غداً."
+      ],
+      "starter_action": "خمس دقائق هادئة قبل النوم.",
+      "obstacles": [
+        { "problem": "لا أجد وقتاً", "tip": "ابدأ بدقيقتين فقط، وزد متى أمكن." }
+      ],
+      "source": null,
+      "verified_at": null,
+      "reviewer": null
+    },
+    {
+      "id": "sample-4",
+      "status": "design-sample",
+      "topic": "family",
+      "surah": null,
+      "ayah": null,
+      "verse_text": null,
+      "guidance_focus": "موضع وصف هداية رابعة، متصلة بالأسرة والبيت.",
+      "life_context": "وقت الطعام أو العودة إلى البيت.",
+      "steps": [
+        "اختر فرداً من أسرتك.",
+        "حدّد ما ستقوله أو تفعله له اليوم.",
+        "نفّذه، وسجّل ما لاحظته."
+      ],
+      "starter_action": "كلمة أو فعل واحد يصل إلى شخص واحد.",
+      "obstacles": [],
+      "source": null,
+      "verified_at": null,
+      "reviewer": null
+    }
+  ]
+}
